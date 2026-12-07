@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "mikehardy/buildcache-action",
+    "synced_tag": "v2.1.0",
+    "synced_commit": "1db83fb06b0da378aa7db7a1110923b904417cbc",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "yarn@4.18.0",
+    "node_version": "24",
+    "script": "package"
+  }
+}
